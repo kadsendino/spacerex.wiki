@@ -1,5 +1,7 @@
 Currently, only the standard gun is available.
-[HOME](https://github.com/prietzem/spacerex/wiki)
+
+[_> HOME_](https://github.com/prietzem/spacerex/wiki)
+
 ***
 
 ### Standard gun
