@@ -5,4 +5,4 @@ A fun little game around the concept of regular expressions. The players weapons
 
 _[> ENEMIES](https://github.com/prietzem/spacerex/wiki/enemies)_
 
-_upgrades_
+_[> UPGRADES](https://github.com/prietzem/spacerex/wiki/upgrades)_
